@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Donut Base -->
+    <path
+        android:fillColor="#E5A65D"
+        android:pathData="M32,8 C18.75,8 8,18.75 8,32 C8,45.25 18.75,56 32,56 C45.25,56 56,45.25 56,32 C56,18.75 45.25,8 32,8 Z M32,40 C27.58,40 24,36.42 24,32 C24,27.58 27.58,24 32,24 C36.42,24 40,27.58 40,32 C40,36.42 36.42,40 32,40 Z" />
+    <!-- Pink Icing -->
+    <path
+        android:fillColor="#FF69B4"
+        android:pathData="M32,10 C20,10 10.5,19 10.1,30.5 C12,32 15,31 17,29 C19,27 22,29 25,30 C28,31 30,28 33,28 C37,28 40,31 43,30 C46,29 48,31 51,30 C53.5,29 53.8,25 53.9,23 C51.5,15.5 42.5,10 32,10 Z M32,38 C28.69,38 26,35.31 26,32 C26,28.69 28.69,26 32,26 C35.31,26 38,28.69 38,32 C38,35.31 35.31,38 32,38 Z" />
+    <!-- Sprinkles -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,16 L24,18 M38,15 L40,19 M46,24 L48,22 M16,24 L19,25"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M28,14 L30,17 M44,18 L46,21 M14,20 L17,20 M34,14 L36,17"
+        android:strokeColor="#FFEB3B"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+</vector>

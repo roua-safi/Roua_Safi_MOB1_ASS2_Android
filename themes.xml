@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RS_ASS2_MOB1_Android" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="android:windowBackground">@color/colorAppBg</item>
+    </style>
+
+    <style name="Theme.RS_ASS2_MOB1_Android" parent="Base.Theme.RS_ASS2_MOB1_Android" />
+</resources>

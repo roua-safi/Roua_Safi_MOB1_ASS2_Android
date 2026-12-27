@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Mode Aesthetic Girly Palette -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#D85B7D</color>
+    <color name="colorHeaderBg">#D85B7D</color>
+    <color name="colorHeaderTitle">#FFFFFF</color>
+    <color name="colorAppBg">#FFF2F5</color>
+    <color name="card_even">#FFFFFF</color>
+    <color name="card_odd">#FCE4EC</color>
+    <color name="text_primary">#2D1520</color>
+    <color name="text_secondary">#7A4B5D</color>
+    <color name="btn_sort_bg">#FFFFFF</color>
+    <color name="btn_sort_text">#C24263</color>
+</resources>

@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Stick -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M30,36 L34,36 L34,60 L30,60 Z" />
+    <!-- Lollipop Candy Circle -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M32,4 C18.75,4 8,14.75 8,28 C8,41.25 18.75,52 32,52 C45.25,52 56,41.25 56,28 C56,14.75 45.25,4 32,4 Z" />
+    <!-- White Swirl Pattern -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,8 C21,8 12,17 12,28 C12,39 21,48 32,48 C43,48 52,39 52,28 C52,17 43,8 32,8 Z M32,14 C39.7,14 46,20.3 46,28 C46,35.7 39.7,42 32,42 C24.3,42 18,35.7 18,28 C18,20.3 24.3,14 32,14 Z" />
+    <path
+        android:fillColor="#00BCD4"
+        android:pathData="M32,18 C26.5,18 22,22.5 22,28 C22,33.5 26.5,38 32,38 C37.5,38 42,33.5 42,28 C42,22.5 37.5,18 32,18 Z" />
+</vector>

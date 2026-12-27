@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Red Outer Pack -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M8,8 L56,8 C58.2,8 60,9.8 60,12 L60,52 C60,54.2 58.2,56 56,56 L8,56 C5.8,56 4,54.2 4,52 L4,12 C4,9.8 5.8,8 8,8 Z" />
+    <!-- Chocolate Wafer Bar 1 -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M12,16 L22,16 L22,48 L12,48 Z" />
+    <!-- Chocolate Wafer Bar 2 -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M24,16 L34,16 L34,48 L24,48 Z" />
+    <!-- Chocolate Wafer Bar 3 -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M36,16 L46,16 L46,48 L36,48 Z" />
+    <!-- Red Accent Ribbon -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M4,28 L60,28 L60,36 L4,36 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,30 L54,30 L54,34 L10,34 Z" />
+</vector>

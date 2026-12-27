@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Outer Dark Cookie Ring -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M32,6 C17.64,6 6,17.64 6,32 C6,46.36 17.64,58 32,58 C46.36,58 58,46.36 58,32 C58,17.64 46.36,6 32,6 Z" />
+    <!-- White Cream Middle Ring Rim -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M32,10 C19.85,10 10,19.85 10,32 C10,44.15 19.85,54 32,54 C44.15,54 54,44.15 54,32 C54,19.85 44.15,10 32,10 Z" />
+    <!-- Inner Dark Cookie Pattern -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M32,14 C22.06,14 14,22.06 14,32 C14,41.94 22.06,50 32,50 C41.94,50 50,41.94 50,32 C50,22.06 41.94,14 32,14 Z" />
+    <!-- Oreo Center Grid Cross / Logo -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M24,24 L40,24 L40,40 L24,40 Z" />
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M28,28 L36,28 L36,36 L28,36 Z" />
+</vector>

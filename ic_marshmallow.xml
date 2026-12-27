@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Marshmallow Body -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M16,16 C16,11.58 23.16,8 32,8 C40.84,8 48,11.58 48,16 L48,48 C48,52.42 40.84,56 32,56 C23.16,56 16,52.42 16,48 Z" />
+    <!-- Top Cap Ellipse -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M32,8 C40.84,8 48,11.58 48,16 C48,20.42 40.84,24 32,24 C23.16,24 16,20.42 16,16 C16,11.58 23.16,8 32,8 Z" />
+    <!-- Android Smile Face on Marshmallow -->
+    <!-- Antennas -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M24,24 L21,19 M40,24 L43,19"
+        android:strokeColor="#78909C"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M26,32 A2,2 0 1,1 26,31.99 Z M38,32 A2,2 0 1,1 38,31.99 Z" />
+    <!-- Smile -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M28,38 C28,41 36,41 36,38 Z" />
+</vector>

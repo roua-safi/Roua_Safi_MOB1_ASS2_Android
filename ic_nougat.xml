@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Nougat Block -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M12,16 L52,16 C54.2,16 56,17.8 56,20 L56,44 C56,46.2 54.2,48 52,48 L12,48 C9.8,48 8,46.2 8,44 L8,20 C8,17.8 9.8,16 12,16 Z" />
+    <!-- Nougat Shadow Bottom -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M8,40 L56,40 L56,44 C56,46.2 54.2,48 52,48 L12,48 C9.8,48 8,46.2 8,44 Z" />
+    <!-- Nut Bits (Colorful Inclusions) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M16,22 L22,20 L24,26 L18,28 Z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M38,22 L44,24 L42,30 L36,28 Z" />
+    <path
+        android:fillColor="#FB8C00"
+        android:pathData="M26,32 L32,30 L34,36 L28,38 Z" />
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M16,36 L22,34 L20,40 L14,42 Z" />
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M40,34 L46,36 L44,42 L38,40 Z" />
+</vector>
